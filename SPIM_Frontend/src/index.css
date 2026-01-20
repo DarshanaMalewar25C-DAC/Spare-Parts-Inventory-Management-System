@@ -1,0 +1,15 @@
+body {
+  background-color: #f8f9fa; /* light grey background */
+}
+
+main {
+  min-height: calc(100vh - 120px); /* so footer sits lower */
+}
+
+.card {
+  border-radius: 0.75rem;
+}
+
+.table thead th {
+  white-space: nowrap;
+}
